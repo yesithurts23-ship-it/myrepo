@@ -1,0 +1,109 @@
+<div class="home-container fade-in">
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Discover. Experience.<br> Celebrate Art.
+      </h1>
+
+      <p class="hero-subtitle">
+        A modern virtual art gallery where creativity meets technology.
+      </p>
+
+      <div class="hero-buttons">
+        <a routerLink="/gallery" class="btn">Explore Gallery</a>
+        <a routerLink="/virtual-tour" class="btn-outline">Virtual Tour</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <img src="https://picsum.photos/600/400?random=22" alt="Hero Art">
+    </div>
+  </section>
+
+  <!-- FEATURED ARTWORKS -->
+  <section class="featured">
+    <h2 class="section-title">Featured Artworks</h2>
+
+    <div class="featured-grid">
+      <img src="https://picsum.photos/300/250?random=10">
+      <img src="https://picsum.photos/300/250?random=11">
+      <img src="https://picsum.photos/300/250?random=12">
+      <img src="https://picsum.photos/300/250?random=13">
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="features-section">
+    <h2 class="section-title">Why Choose Our Gallery?</h2>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>✨ Modern Virtual Experience</h3>
+        <p>Navigate immersive digital spaces crafted for art lovers.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>🎨 Artist Friendly</h3>
+        <p>Upload, manage, and showcase your artwork globally.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>📚 Curated Exhibitions</h3>
+        <p>Professionally curated exhibitions with meaningful insights.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTIST SPOTLIGHT -->
+  <section class="spotlight">
+    <h2 class="section-title">Artist Spotlight</h2>
+
+    <div class="spotlight-box">
+      <div class="spotlight-img">
+        <img src="https://picsum.photos/500/350?random=60">
+      </div>
+
+      <div class="spotlight-info">
+        <h3>Riya Sharma</h3>
+        <p>
+          Known for vibrant landscapes that capture emotion and movement.
+        </p>
+        <a routerLink="/gallery" class="btn-small">View Artworks</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIRTUAL TOUR PREVIEW -->
+  <section class="tour-preview">
+    <h2 class="section-title">Take a Virtual Tour</h2>
+
+    <div class="tour-box">
+      <img src="https://picsum.photos/1000/400?random=88">
+      <div class="tour-overlay">
+        <a routerLink="/virtual-tour" class="btn">Start Tour</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHOOSE ROLE SECTION -->
+  <section class="role-section">
+    <h2 class="section-title">Choose Your Role</h2>
+
+    <div class="role-grid">
+      <app-role-card role="Admin" link="/admin"></app-role-card>
+      <app-role-card role="Artist" link="/artist"></app-role-card>
+      <app-role-card role="Curator" link="/curator"></app-role-card>
+      <app-role-card role="Visitor" link="/visitor"></app-role-card>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta">
+    <h2>Ready to Explore More?</h2>
+    <p>Begin your journey into digital artistry today.</p>
+    <a routerLink="/gallery" class="btn">Start Exploring</a>
+  </section>
+
+</div>

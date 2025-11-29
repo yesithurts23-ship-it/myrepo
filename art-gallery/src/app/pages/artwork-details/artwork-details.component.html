@@ -1,0 +1,66 @@
+<div class="details-container fade-in">
+
+  <!-- HERO / ARTWORK IMAGE -->
+  <section class="art-hero">
+    <img [src]="art?.image" alt="Artwork Image">
+  </section>
+
+  <!-- ARTWORK CONTENT -->
+  <section class="art-content">
+
+    <!-- LEFT -->
+    <div class="art-left">
+      <h1 class="art-title">{{ art?.title }}</h1>
+      <p class="art-artist">by {{ art?.artist }}</p>
+
+      <p class="art-description">
+        {{ art?.description }}
+      </p>
+
+      <!-- META INFO -->
+      <div class="meta-box">
+        <div class="meta-item">
+          <span class="meta-label">Category</span>
+          <span class="meta-value">{{ art?.category }}</span>
+        </div>
+
+        <div class="meta-item">
+          <span class="meta-label">Created</span>
+          <span class="meta-value">{{ art?.year }}</span>
+        </div>
+
+        <div class="meta-item">
+          <span class="meta-label">Dimensions</span>
+          <span class="meta-value">{{ art?.dimensions }}</span>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <a routerLink="/gallery" class="btn-back">Back to Gallery</a>
+    </div>
+
+    <!-- RIGHT / ARTIST CARD -->
+    <div class="art-right">
+      <div class="artist-card">
+        <img src="https://picsum.photos/100?random=199" class="artist-img" />
+        <h3>{{ art?.artist }}</h3>
+        <p>Contemporary Artist</p>
+        <a routerLink="/gallery" class="btn-small">See More Works</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- RECOMMENDED ARTWORKS -->
+  <section class="recommended">
+    <h2>More Like This</h2>
+
+    <div class="recommended-grid">
+      <img src="https://picsum.photos/300/250?random=41">
+      <img src="https://picsum.photos/300/250?random=42">
+      <img src="https://picsum.photos/300/250?random=43">
+      <img src="https://picsum.photos/300/250?random=44">
+    </div>
+  </section>
+
+</div>

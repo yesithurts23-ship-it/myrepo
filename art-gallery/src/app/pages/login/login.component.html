@@ -1,0 +1,35 @@
+<div class="login-container fade-in">
+
+  <div class="login-box">
+
+    <h1 class="title">Welcome Back</h1>
+    <p class="subtitle">Sign in to access your dashboard</p>
+
+    <!-- ROLE SELECTION -->
+    <div class="role-select">
+      <label>Select your role:</label>
+      <select [(ngModel)]="selectedRole">
+        <option value="admin">Admin</option>
+        <option value="artist">Artist</option>
+        <option value="curator">Curator</option>
+        <option value="visitor">Visitor</option>
+      </select>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="input-group">
+      <label>Email</label>
+      <input type="email" [(ngModel)]="email" placeholder="Enter your email">
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="input-group">
+      <label>Password</label>
+      <input type="password" [(ngModel)]="password" placeholder="Enter password">
+    </div>
+
+    <!-- LOGIN BUTTON -->
+    <button class="btn" (click)="login()">Login</button>
+
+  </div>
+</div>

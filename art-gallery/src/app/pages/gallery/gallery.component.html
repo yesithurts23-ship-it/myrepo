@@ -1,0 +1,27 @@
+<div class="gallery-page fade-in">
+
+  <!-- PAGE HERO -->
+  <section class="gallery-hero">
+    <h1 class="gallery-title">Artworks Gallery</h1>
+    <p class="gallery-subtitle">
+      Explore curated masterpieces from talented artists around the world.
+    </p>
+  </section>
+
+  <!-- FILTER BAR (Optional placeholder for future) -->
+  <section class="filter-bar">
+    <input type="text" placeholder="Search artworks..." class="search-box" />
+  </section>
+
+  <!-- GALLERY GRID -->
+  <section class="gallery-grid">
+
+    <app-artwork-card
+      *ngFor="let art of artworksList"
+      [art]="art"
+      class="fade-card">
+    </app-artwork-card>
+
+  </section>
+
+</div>

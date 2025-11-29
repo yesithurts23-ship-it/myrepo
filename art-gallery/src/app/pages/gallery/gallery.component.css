@@ -1,0 +1,96 @@
+/* PAGE WRAPPER */
+.gallery-page {
+  width: 100%;
+  padding: 40px 20px 80px;
+  max-width: 1350px;
+  margin: auto;
+}
+
+/* -------------------------
+   PAGE HERO
+-------------------------- */
+.gallery-hero {
+  text-align: center;
+  margin: 50px 0 40px;
+  animation: fadeIn 1s ease;
+}
+
+.gallery-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.gallery-subtitle {
+  font-size: 18px;
+  color: #555;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* -------------------------
+   SEARCH / FILTER BAR
+-------------------------- */
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.search-box {
+  width: 350px;
+  padding: 14px 18px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+  transition: 0.25s;
+}
+
+.search-box:focus {
+  border-color: #111;
+  outline: none;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+/* -------------------------
+   GALLERY GRID
+-------------------------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px,1fr));
+  gap: 32px;
+  padding-top: 10px;
+}
+
+/* Fade animation for each artwork card */
+.fade-card {
+  animation: fadeUp 0.8s ease forwards;
+  opacity: 0;
+}
+
+/* -------------------------
+   RESPONSIVE
+-------------------------- */
+@media (max-width: 900px) {
+  .gallery-title {
+    font-size: 32px;
+  }
+  .search-box {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+/* -------------------------
+   ANIMATIONS
+-------------------------- */
+@keyframes fadeUp {
+  from { transform: translateY(25px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

@@ -1,0 +1,23 @@
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo" routerLink="/home">ArtGallery</div>
+
+
+        <ul class="nav-links">
+            <li><a routerLink="/home">Home</a></li>
+            <li><a routerLink="/gallery">Gallery</a></li>
+            <li><a routerLink="/virtual-tour">Virtual Tour</a></li>
+
+            <li class="dropdown">
+                <span class="role-toggle">Roles ▾</span>
+                <div class="dropdown-menu">
+                    <a [routerLink]="['/login']" [queryParams]="{ role: 'admin' }">Admin</a>
+                    <a [routerLink]="['/login']" [queryParams]="{ role: 'artist' }">Artist</a>
+                    <a [routerLink]="['/login']" [queryParams]="{ role: 'curator' }">Curator</a>
+                    <a [routerLink]="['/login']" [queryParams]="{ role: 'visitor' }">Visitor</a>
+                </div>
+            </li>
+
+        </ul>
+    </div>
+</nav>
